@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاطمة محمد الحريري | محفظة أعمال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f1;--surf:#fff;--ink:#1c2620;--mute:#56645a;--line:#d9e0d8;--pri:#436347;--pri-ink:#fff;--acc:#c0617a;--r:14px;--sh:0 1px 2px rgba(28,38,32,.06),0 8px 24px rgba(28,38,32,.07)}
+:root[data-t=dark]{--bg:#111815;--surf:#1a231e;--ink:#e7eee9;--mute:#a2b1a7;--line:#2c3a32;--pri:#8fb898;--pri-ink:#0f1a13;--acc:#e59bae;--sh:0 8px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:17px}
+h1,h2,h3{font-family:"El Messiri","IBM Plex Sans Arabic",serif;line-height:1.35}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:10px}
+.lead{color:var(--mute);max-width:60ch;margin-bottom:32px}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"El Messiri",serif;font-weight:700;font-size:1.3rem;text-decoration:none;margin-inline-end:auto}
+.links{display:flex;gap:4px;overflow-x:auto}
+.links a{padding:6px 14px;border-radius:99px;text-decoration:none;color:var(--mute);white-space:nowrap;font-weight:500}
+.links a:hover,.links a.on{background:var(--surf);color:var(--ink)}
+.tg{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surf);display:grid;place-items:center}
+.tg svg{width:20px;height:20px}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:700;letter-spacing:-.01em}
+.role{font-size:1.25rem;color:var(--pri);font-weight:600;margin:12px 0 14px}
+.hero p.in{color:var(--mute);max-width:54ch;margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:99px;border:1.5px solid var(--pri);background:var(--pri);color:var(--pri-ink);text-decoration:none;font-weight:600}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{filter:brightness(1.08)}.btn.o:hover{border-color:var(--pri)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.collage{position:relative;aspect-ratio:1/1;max-width:480px;width:100%;margin-inline:auto}
+.collage button{position:absolute;border:6px solid var(--surf);border-radius:var(--r);overflow:hidden;padding:0;box-shadow:var(--sh);background:var(--surf);transition:transform .25s}
+.collage button:hover{transform:scale(1.03) rotate(0)!important;z-index:5}
+.collage img{width:100%;height:100%;object-fit:cover;display:block}
+.collage .c1{width:58%;height:64%;top:0;right:0;transform:rotate(2deg)}
+.collage .c2{width:52%;height:46%;bottom:6%;left:0;transform:rotate(-3deg)}
+.collage .c3{width:36%;height:34%;bottom:0;right:14%;transform:rotate(4deg)}
+/* works */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.f{padding:8px 18px;border-radius:99px;border:1px solid var(--line);background:var(--surf);font-weight:500}
+.f small{color:var(--mute);margin-inline-start:6px}
+.f[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:var(--pri-ink)}
+.f[aria-pressed=true] small{color:inherit;opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{text-align:start;background:var(--surf);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;padding:0;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.th{position:relative;aspect-ratio:4/3;background:#222;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.bd{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:rgba(20,28,23,.78);color:#fff;font-size:.8rem;padding:2px 12px;border-radius:99px}
+.pl{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center}
+.pl:after{content:"";border-inline-start:16px solid #222;border-block:10px solid transparent;margin-inline-start:-4px}
+.tx{padding:16px 18px 20px}
+.tx h3{font-size:1.1rem;margin-bottom:4px}
+.tx p{color:var(--mute);font-size:.93rem;line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pt{aspect-ratio:4/3;background:linear-gradient(135deg,var(--pri),color-mix(in srgb,var(--pri) 55%,var(--acc)));color:var(--pri-ink);padding:18px;font-size:.88rem;line-height:1.7;overflow:hidden;position:relative;direction:rtl;white-space:pre-line}
+.pt:after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(transparent,color-mix(in srgb,var(--pri) 90%,#000))}
+/* modal */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;color:var(--ink)}
+dialog::backdrop{background:rgba(8,12,10,.82)}
+.m{position:relative;margin:3vh auto;width:min(1040px,94vw);max-height:94vh;overflow:auto;background:var(--surf);border-radius:18px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,1fr)}
+.mv{background:#0c110e;display:grid;place-items:center;min-height:300px;position:relative;border-radius:18px 0 0 18px}
+html[dir=rtl] .mv{border-radius:0 18px 18px 0}
+.mv img,.mv video{max-width:100%;max-height:80vh;display:block}
+.mv iframe{width:100%;height:70vh;border:0;background:#fff}
+.mv pre{width:100%;max-height:80vh;overflow:auto;margin:0;padding:24px;background:var(--bg);color:var(--ink);font:inherit;white-space:pre-wrap;line-height:1.9;font-size:.98rem;align-self:stretch}
+.mi{padding:30px 26px;display:flex;flex-direction:column;gap:14px}
+.mi h3{font-size:1.5rem}.mi p{color:var(--mute)}
+.mi .btn{justify-content:center}
+.x{position:absolute;inset-block-start:10px;inset-inline-start:10px;z-index:3;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#111;font-size:1.4rem;line-height:1}
+.nv{position:absolute;inset-block:0;margin-block:auto;height:44px;width:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#111;font-size:1.4rem;z-index:2}
+.nv.n{left:10px}.nv.p{right:10px}
+.ct{direction:ltr;position:absolute;inset-block-end:10px;inset-inline:0;margin:auto;width:max-content;background:rgba(0,0,0,.65);color:#fff;font-size:.85rem;padding:0 12px;border-radius:99px}
+/* contact */
+.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.cl{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+form{background:var(--surf);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:grid;gap:14px}
+label{font-weight:500;display:grid;gap:4px}
+input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+.note{color:var(--mute);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);text-align:center;font-size:.92rem}
+@media(max-width:860px){.tg{order:2}.links{order:3;width:100%}nav{gap:8px 14px;padding-block:8px}.hero .wrap,.ab,.cg{grid-template-columns:1fr;gap:32px}.collage{max-width:380px}section{padding:60px 0}
+.m{grid-template-columns:1fr}.mv,html[dir=rtl] .mv{border-radius:18px 18px 0 0}.mv iframe{height:62vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#home" id="logo"></a>
+<div class="links"><a href="#home">الرئيسية</a><a href="#works">أعمالي</a><a href="#contact">تواصل معي</a></div>
+<button class="tg" id="tg" aria-label="تبديل الوضع الليلي والنهاري"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="ico" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div><h1 id="h-name"></h1><p class="role" id="h-role"></p><p class="in" id="h-in"></p>
+<div class="cta"><a class="btn" href="#works">استعراض الأعمال</a><a class="btn o" href="#contact">تواصل معي</a></div></div>
+<div class="collage" id="collage"></div>
+</div></section>
+<section id="works"><div class="wrap"><h2>أعمالي</h2><p class="lead">اضغطي على أي عمل لعرضه بحجم كامل مع تفاصيله.</p>
+<div class="filters" id="filters" role="group" aria-label="تصفية الأعمال"></div><div class="grid" id="grid"></div></div></section>
+<section id="contact"><div class="wrap"><h2>تواصل معي</h2><p class="lead">أخبريني عن فكرتك أو مشروعك وسأردّ عليك.</p>
+<div class="cg"><div class="cl" id="cl"></div>
+<form id="form"><label>الاسم<input name="n" required autocomplete="name"></label><label>الرسالة<textarea name="m" required></textarea></label>
+<button class="btn" type="submit">إرسال الرسالة</button><p class="note" id="fn"></p></form></div></div></section>
+</main>
+<footer><div class="wrap"><span id="ft"></span></div></footer>
+<dialog id="dlg" aria-label="تفاصيل العمل"></dialog>
+<script src="assets/config.js"></script>
+<script src="assets/data.js"></script>
+<script>
+const S=window.SITE,W=window.WORKS,$=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CATS=[["all","الكل"],["design","هوية بصرية وتصميم"],["video","فيديو وأنيميشن"],["deck","عروض تقديمية"],["story","قصص ومحتوى"],["web","ألعاب ومواقع"],["prompt","هندسة الأوامر"]];
+/* theme */
+const root=document.documentElement;
+function setT(t){root.dataset.t=t;try{localStorage.setItem("t",t)}catch(e){}
+$("#ico").setAttribute("d",t==="dark"?"M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6 4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z":"M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z")}
+let t0;try{t0=localStorage.getItem("t")}catch(e){}
+setT(t0||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+$("#tg").onclick=()=>setT(root.dataset.t==="dark"?"light":"dark");
+/* text */
+$("#logo").textContent=S.name;$("#h-name").textContent=S.name;$("#h-role").textContent=S.role;$("#h-in").textContent=S.intro;
+$("#ft").textContent=`© ${S.name}`;
+/* collage */
+const pick=["هوية Roast & Root البصرية","طفلة تتفاعل مع فراشة","الدور دوري والدور دورك"].map(n=>W.find(w=>w.title===n));
+$("#collage").innerHTML=pick.map((w,i)=>`<button class="c${i+1}" data-id="${w.id}" aria-label="${esc(w.title)}"><img src="assets/${w.thumb}" alt="" loading="lazy"></button>`).join("");
+/* grid */
+let cur="all";
+const badge=w=>({video:"فيديو",pages:`${w.n} صفحة`,image:"صورة",game:"لعبة",link:"رابط",text:"أمر"}[w.type]);
+function card(w){const th=w.type==="text"?`<div class="pt">${esc(w.text.slice(0,260))}<span class="bd">${badge(w)}</span></div>`:
+`<div class="th"><img src="assets/${w.thumb}" alt="" loading="lazy"><span class="bd">${badge(w)}</span>${w.type==="video"?'<span class="pl"></span>':""}</div>`;
+return `<button class="card" data-id="${w.id}">${th}<div class="tx"><h3>${esc(w.title)}</h3><p>${esc(w.desc)}</p></div></button>`}
+function render(){$("#filters").innerHTML=CATS.map(([k,l])=>`<button class="f" data-c="${k}" aria-pressed="${k===cur}">${l}<small>${k==="all"?W.length:W.filter(w=>w.cat===k).length}</small></button>`).join("");
+$("#grid").innerHTML=W.filter(w=>cur==="all"||w.cat===cur).map(card).join("")}
+render();
+$("#filters").onclick=e=>{const b=e.target.closest(".f");if(b){cur=b.dataset.c;render()}};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b)openW(+b.dataset.id)});
+/* modal */
+const dlg=$("#dlg");let pg=1,cw=null;
+function view(){const w=cw;
+if(w.type==="video")return `<video src="assets/${w.src}" poster="assets/${w.thumb}" controls autoplay playsinline></video>`;
+if(w.type==="image")return `<img src="assets/${w.src}" alt="${esc(w.title)}">`;
+if(w.type==="game")return `<iframe src="assets/${w.src}" sandbox="allow-scripts allow-same-origin" title="${esc(w.title)}"></iframe>`;
+if(w.type==="text")return `<pre>${esc(w.text)}</pre>`;
+if(w.type==="pages")return `<button class="nv p" aria-label="السابق">›</button><img id="pi" src="${pageSrc()}" alt=""><button class="nv n" aria-label="التالي">‹</button><span class="ct"></span>`;
+return `<div style="padding:40px;text-align:center"><img src="assets/${w.thumb}" alt="" style="max-height:300px;border-radius:12px"></div>`}
+function pageSrc(){const w=cw;return "assets/"+(w.pages.includes("%02d")?w.pages.replace("%02d",String(pg).padStart(2,"0")):w.pages.replace("%d",pg))}
+function setPg(n){pg=(n+cw.n-1)%cw.n+1;$("#pi").src=pageSrc();$(".ct").textContent=`${pg} / ${cw.n}`}
+function openW(id){cw=W.find(w=>w.id===id);pg=1;const w=cw;
+const acts=(w.dl?`<a class="btn" href="assets/${w.dl}" download>تنزيل الملف PDF</a>`:"")+(w.type==="game"?`<a class="btn o" href="assets/${w.src}" target="_blank" rel="noopener">فتح في صفحة مستقلة</a>`:"")+(w.href?`<a class="btn" href="${esc(w.href)}" target="_blank" rel="noopener">فتح الرابط</a>`:"");
+dlg.innerHTML=`<div class="m"><button class="x" aria-label="إغلاق">×</button><div class="mv">${view()}</div><div class="mi"><span class="chip" style="align-self:flex-start">${CATS.find(c=>c[0]===w.cat)[1]}</span><h3>${esc(w.title)}</h3><p>${esc(w.desc)}</p>${acts}</div></div>`;
+if(w.type==="pages"){setPg(1)}
+dlg.showModal()}
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".x"))dlg.close();
+if(e.target.closest(".nv.n"))setPg(pg+1);if(e.target.closest(".nv.p"))setPg(pg-1)});
+dlg.addEventListener("keydown",e=>{if(cw&&cw.type==="pages"){if(e.key==="ArrowLeft")setPg(pg+1);if(e.key==="ArrowRight")setPg(pg-1)}});
+dlg.addEventListener("close",()=>{dlg.innerHTML="";cw=null});
+/* contact */
+const L=[];
+if(S.whatsapp)L.push(["واتساب","https://wa.me/"+S.whatsapp.replace(/\D/g,""),1]);
+if(S.email)L.push(["البريد الإلكتروني","mailto:"+S.email,1]);
+[["لينكدإن",S.linkedin],["فيسبوك",S.facebook],["إنستغرام",S.instagram]].forEach(([n,u])=>{if(u)L.push([n,u,0])});
+$("#cl").innerHTML=L.map(([n,u,p])=>`<a class="btn ${p?"":"o"}" href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join("");
+$("#fn").textContent=S.whatsapp?"ستُفتح محادثة واتساب والرسالة جاهزة للإرسال.":S.email?"سيُفتح تطبيق البريد والرسالة جاهزة للإرسال.":"إرسال الرسائل غير مفعّل بعد. أضيفي واتساب أو بريداً في ملف الإعدادات.";
+$("#form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),txt=`${f.get("m")}\n\n${f.get("n")}`;
+if(S.whatsapp)open("https://wa.me/"+S.whatsapp.replace(/\D/g,"")+"?text="+encodeURIComponent(txt),"_blank");
+else if(S.email)location.href=`mailto:${S.email}?subject=${encodeURIComponent("رسالة من الموقع")}&body=${encodeURIComponent(txt)}`}
+/* active link */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
